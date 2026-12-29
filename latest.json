@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "tag": "v1.0.5",
-  "generated_at": "2026-12-29T20:07:54.089588Z",
+  "generated_at": "2026-12-29T21:37:50.552402Z",
   "release_page_url": "https://github.com/mh618937/studiesarena-bodhios-releases/releases/tag/v1.0.5",
   "admin": {
     "version_name": "1.0.5",
@@ -15,14 +15,14 @@
       "android_arm64-v8a": {
         "file_name": "StudyArena_Admin_v1.0.5_Android_arm64-v8a.apk",
         "url": "https://github.com/mh618937/studiesarena-bodhios-releases/releases/download/v1.0.5/StudyArena_Admin_v1.0.5_Android_arm64-v8a.apk",
-        "sha256": "50c768d2de9c17c958400d698117e1662fbd24d9b636493b0da53882693dcb0a",
-        "size_bytes": 39447260
+        "sha256": "c812a2296ac541b46039266022d3ea88c18432caa816ef7d383f550eddffa385",
+        "size_bytes": 39476624
       },
       "android_armeabi-v7a": {
         "file_name": "StudyArena_Admin_v1.0.5_Android_armeabi-v7a.apk",
         "url": "https://github.com/mh618937/studiesarena-bodhios-releases/releases/download/v1.0.5/StudyArena_Admin_v1.0.5_Android_armeabi-v7a.apk",
-        "sha256": "2c9c9ceb0b440f25f82a852f4887b8794280ad3f0aa795baa38cce5448b84614",
-        "size_bytes": 37220542
+        "sha256": "ac1aed6322eb0b326cd0d08a01bedce178c02a9e8e23e1942d510ebc79b9ffe9",
+        "size_bytes": 37249906
       },
       "windows_x64": {
         "file_name": "StudyArena_Admin_v1.0.5_Windows_Setup.exe",
