@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "tag": "v1.0.5",
+  "generated_at": "2026-12-29T20:07:54.089588Z",
+  "release_page_url": "https://github.com/mh618937/studiesarena-bodhios-releases/releases/tag/v1.0.5",
+  "admin": {
+    "version_name": "1.0.5",
+    "version_code": 6,
+    "min_version_code": 1,
+    "force_update": false,
+    "title": "StudyArena Admin Update (v1.0.5)",
+    "message": "A newer version of StudyArena Admin is available with improvements and fixes.",
+    "release_url": "https://github.com/mh618937/studiesarena-bodhios-releases/releases/tag/v1.0.5",
+    "assets": {
+      "android_arm64-v8a": {
+        "file_name": "StudyArena_Admin_v1.0.5_Android_arm64-v8a.apk",
+        "url": "https://github.com/mh618937/studiesarena-bodhios-releases/releases/download/v1.0.5/StudyArena_Admin_v1.0.5_Android_arm64-v8a.apk",
+        "sha256": "50c768d2de9c17c958400d698117e1662fbd24d9b636493b0da53882693dcb0a",
+        "size_bytes": 39447260
+      },
+      "android_armeabi-v7a": {
+        "file_name": "StudyArena_Admin_v1.0.5_Android_armeabi-v7a.apk",
+        "url": "https://github.com/mh618937/studiesarena-bodhios-releases/releases/download/v1.0.5/StudyArena_Admin_v1.0.5_Android_armeabi-v7a.apk",
+        "sha256": "2c9c9ceb0b440f25f82a852f4887b8794280ad3f0aa795baa38cce5448b84614",
+        "size_bytes": 37220542
+      },
+      "windows_x64": {
+        "file_name": "StudyArena_Admin_v1.0.5_Windows_Setup.exe",
+        "url": "https://github.com/mh618937/studiesarena-bodhios-releases/releases/download/v1.0.5/StudyArena_Admin_v1.0.5_Windows_Setup.exe",
+        "sha256": "1f0faa9d496ac0d8169ea01b6fd05d346c8a205703bc6a520be01a1ecf873a22",
+        "size_bytes": 36411940
+      }
+    }
+  },
+  "student": {
+    "version_name": "1.0.4",
+    "version_code": 5,
+    "min_version_code": 1,
+    "force_update": false,
+    "title": "Students Arena Update (v1.0.4)",
+    "message": "A newer version of Students Arena is available with improvements and fixes.",
+    "release_url": "https://github.com/mh618937/studiesarena-bodhios-releases/releases/tag/v1.0.5",
+    "assets": {
+      "android_arm64-v8a": {
+        "file_name": "StudyArena_Student_v1.0.4_Android_arm64-v8a.apk",
+        "url": "https://github.com/mh618937/studiesarena-bodhios-releases/releases/download/v1.0.5/StudyArena_Student_v1.0.4_Android_arm64-v8a.apk",
+        "sha256": "852905d5aaddb2bddd53eba5f9f761433872beb31a57abff1ae634a8fe64c684",
+        "size_bytes": 24837440
+      },
+      "android_armeabi-v7a": {
+        "file_name": "StudyArena_Student_v1.0.4_Android_armeabi-v7a.apk",
+        "url": "https://github.com/mh618937/studiesarena-bodhios-releases/releases/download/v1.0.5/StudyArena_Student_v1.0.4_Android_armeabi-v7a.apk",
+        "sha256": "1e7da28e6e302ea361ef19437aa0b0f9d4a4a9a2e58b179552d65ca32594657d",
+        "size_bytes": 22960412
+      }
+    }
+  }
+}
